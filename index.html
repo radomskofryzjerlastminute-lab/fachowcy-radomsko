@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Fachowcy Radomsko – mechanik, remont, elektryk: wolne terminy</title>
+<meta name="description" content="Mechanik, wulkanizacja, remont, malarz, hydraulik, elektryk i inni fachowcy z Radomska i okolic. Zobacz wolne terminy i zadzwoń albo opisz zlecenie. Za darmo.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16323b">
+<meta property="og:title" content="Fachowcy – Radomsko i okolice">
+<meta property="og:description" content="Wolne terminy u mechanika, ekipy remontowej, elektryka i innych fachowców.">
+<meta property="og:image" content="https://fachowcy.radomskolastminute.pl/ikona-512.png">
+<meta property="og:url" content="https://fachowcy.radomskolastminute.pl/">
+<meta property="og:locale" content="pl_PL">
+<link rel="canonical" href="https://fachowcy.radomskolastminute.pl/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikona-180.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header><div class="gl"><a href="#start"><img src="ikona.svg" width="48" height="48" alt=""><span><b>Fachowcy</b><span>Radomsko i okolice</span></span></a></div></header>
+<main>
+  <noscript><p>Włącz JavaScript, żeby zobaczyć fachowców.</p></noscript>
+  <section id="start" hidden></section>
+  <section id="lista" hidden></section>
+  <section id="zlecenie" hidden></section>
+  <section id="konto" hidden></section>
+  <section id="moje" hidden></section>
+  <section id="pomoc" hidden>
+    <h2>Jak to działa</h2>
+    <p><b>Szukasz fachowca?</b> Wybierz branżę i zadzwoń do tego, kto ma wolny termin. Nie chcesz dzwonić po kolei? Opisz zlecenie, a fachowcy z tej branży zobaczą je i oddzwonią.</p>
+    <p><b>Jesteś fachowcem?</b> Załóż konto w zakładce „Dla fachowca”. Sprawdzimy telefon i pokażemy Twój wpis. Bez opłat i bez prowizji.</p>
+    <p><b>Nagła awaria w domu?</b> Skorzystaj z aplikacji <a href="https://awaria.radomskolastminute.pl/">Mam awarię!</a> Tam znajdziesz numery pogotowia i pierwsze kroki.</p>
+    <h2>Zanim ktoś przyjedzie</h2>
+    <p class="uw">Zapytaj o cenę i dojazd, a ustalenia potwierdź SMS-em. Nie płać całości z góry. Przy gazie i prądzie poproś o pokazanie uprawnień. Weź rachunek.</p>
+    <h2>Prywatność i zasady</h2>
+    <p id="admin"></p>
+    <p><b>Oglądanie</b> nie wymaga konta ani danych.</p>
+    <p><b>Zlecenie:</b> zapisujemy opis, miejsce, imię i telefon. Widzą je tylko sprawdzeni fachowcy z wybranej branży i administrator, a robimy to za Twoją zgodą (art. 6 ust. 1 lit. a RODO). Zlecenie znika samo po 14 dniach, a wcześniej usuniesz je swoim linkiem. Żeby ograniczyć spam, przez najwyżej kilka dni przechowujemy skrót adresu internetowego.</p>
+    <p><b>Fachowiec:</b> nazwa, telefon, branże, miejsce, opis, godziny i terminy są publiczne za Twoją zgodą. Konto działa też w aplikacji „Mam awarię!”. Wpis usuniesz w każdej chwili. Konto usuniesz w „Mam awarię!”.</p>
+    <p>Dane przechowują dla nas dostawcy hostingu i bazy danych. Przy logowaniu Cloudflare sprawdza, czy nie jesteś robotem. Możesz zobaczyć, poprawić i usunąć swoje dane, wycofać zgodę oraz złożyć skargę do Prezesa UODO.</p>
+    <p>Aplikacja tylko łączy ludzi. Umawiasz się bezpośrednio z fachowcem i to on odpowiada za swoją pracę i cenę. Wolno wpisać tylko siebie lub swoją firmę.</p>
+    <h2>Dodaj do ekranu telefonu</h2>
+    <p><b>Android (Chrome):</b> menu ⋮, potem „Zainstaluj aplikację” albo „Dodaj do ekranu głównego”.</p>
+    <p><b>iPhone (Safari):</b> „Udostępnij”, potem „Do ekranu początkowego”.</p>
+    <h2>Kontakt</h2>
+    <p><a href="mailto:kontakt@radomskolastminute.pl">kontakt@radomskolastminute.pl</a></p>
+    <p><a href="https://aplikacje.radomskolastminute.pl/">Wszystkie aplikacje Radomsko Last Minute</a></p>
+    <p><a href="https://buycoffee.to/kawadlalastminute" target="_blank" rel="noopener">Postaw kawę</a></p>
+  </section>
+  <div id="robot"></div>
+</main>
+<nav aria-label="Menu"><a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg>Szukaj</a><a href="#zlecenie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v12l-4 4H5ZM15 20v-4h4M8.500 9h7M8.500 13h4"/></svg>Opisz zlecenie</a><a href="#konto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1ZM9 9V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M4 13.500h16"/></svg><span>Dla fachowca <i id="ile" hidden></i></span></a><a href="#pomoc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.3-1 .8-1 1.700M12 16.800v.1"/></svg>Pomoc</a></nav>
+<script src="config.js?v=1"></script>
+<script src="ikony.js?v=1"></script>
+<script src="baza.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
