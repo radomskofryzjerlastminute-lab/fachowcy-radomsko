@@ -30,7 +30,7 @@ function karta(x, b) {
 }
 function start() {
   var l = L || [], z = poKolei(l.filter(function (x) { return x.pilne || wolne(x).length; }));
-  $("start").innerHTML = '<div class="hero"><h1>Znajdź fachowca, który ma wolny termin</h1><p>Mechanik, remont, elektryk i inni. Zadzwoń albo opisz zlecenie.</p></div>' + PAS +
+  $("start").innerHTML = '<div class="hero"><h1>Znajdź fachowca, który ma wolny termin</h1><p>Mechanik, remont, elektryk i inni. Zadzwoń albo opisz zlecenie.</p></div>' + '<div style="margin:16px 0"><minutek-okno tekst="Kogo szukasz?" pole="Zapytaj…" pytania="Mechanik|Hydraulik|Elektryk|Remont" kolor="#16323b"><a href="https://aplikacje.radomskolastminute.pl/#minutek">Zapytaj Minutka</a></minutek-okno></div>' + PAS +
     BRANZE.map(function (g) { return '<div class="grupa"><h3>' + g.g + '</h3><div class="kafle ' + g.k + '">' + g.b.map(function (b) { var n = l.filter(function (x) { return x.branze.indexOf(b[0]) >= 0 && (x.pilne || wolne(x).length); }).length; return '<a href="#b=' + b[0] + '">' + RYSUNEK(b[0]) + "<span>" + b[1] + "</span>" + (n ? "<small>wolny termin</small>" : "") + "</a>"; }).join("") + "</div></div>"; }).join("") +
     '<div class="pas"><h2>Nie chcesz dzwonić po kolei?</h2><p>Napisz, co jest do zrobienia. Fachowcy z tej branży oddzwonią.</p><a class="btn sz" href="#zlecenie">Opisz zlecenie</a></div>' +
     (z.length ? "<h2>Najbliższe wolne terminy</h2>" + '<ul class="lista">' + z.slice(0, 4).map(function (x) { return karta(x); }).join("") + "</ul>" : "") +
